@@ -1,0 +1,206 @@
+{
+  "dataset": "RIPL-v1",
+  "seed": 4721,
+  "steps": 1800,
+  "parameters": 301,
+  "traces": [
+    {
+      "step": 0,
+      "failures": 861
+    },
+    {
+      "step": 5,
+      "failures": 861
+    },
+    {
+      "step": 15,
+      "failures": 782
+    },
+    {
+      "step": 30,
+      "failures": 331
+    },
+    {
+      "step": 60,
+      "failures": 43
+    },
+    {
+      "step": 120,
+      "failures": 0
+    },
+    {
+      "step": 240,
+      "failures": 0
+    },
+    {
+      "step": 480,
+      "failures": 0
+    },
+    {
+      "step": 900,
+      "failures": 0
+    },
+    {
+      "step": 1800,
+      "failures": 0
+    }
+  ],
+  "byGroup": {
+    "all": {
+      "maps": 160,
+      "reachable": 137,
+      "paths": 137,
+      "optimal": 137,
+      "disconnected": 23,
+      "falseRoutes": 0,
+      "fieldsExact": 160,
+      "passableCells": 146934,
+      "cellErrors": 0,
+      "stalled": 0,
+      "sumExcess": 0,
+      "worstExcess": 0
+    },
+    "mosaic": {
+      "maps": 40,
+      "reachable": 37,
+      "paths": 37,
+      "optimal": 37,
+      "disconnected": 3,
+      "falseRoutes": 0,
+      "fieldsExact": 40,
+      "passableCells": 43114,
+      "cellErrors": 0,
+      "stalled": 0,
+      "sumExcess": 0,
+      "worstExcess": 0
+    },
+    "labyrinth": {
+      "maps": 40,
+      "reachable": 40,
+      "paths": 40,
+      "optimal": 40,
+      "disconnected": 0,
+      "falseRoutes": 0,
+      "fieldsExact": 40,
+      "passableCells": 21592,
+      "cellErrors": 0,
+      "stalled": 0,
+      "sumExcess": 0,
+      "worstExcess": 0
+    },
+    "detour": {
+      "maps": 40,
+      "reachable": 40,
+      "paths": 40,
+      "optimal": 40,
+      "disconnected": 0,
+      "falseRoutes": 0,
+      "fieldsExact": 40,
+      "passableCells": 36807,
+      "cellErrors": 0,
+      "stalled": 0,
+      "sumExcess": 0,
+      "worstExcess": 0
+    },
+    "barrier": {
+      "maps": 40,
+      "reachable": 20,
+      "paths": 20,
+      "optimal": 20,
+      "disconnected": 20,
+      "falseRoutes": 0,
+      "fieldsExact": 40,
+      "passableCells": 45421,
+      "cellErrors": 0,
+      "stalled": 0,
+      "sumExcess": 0,
+      "worstExcess": 0
+    }
+  },
+  "experiments": {
+    "trained": {
+      "maps": 160,
+      "reachable": 137,
+      "paths": 137,
+      "optimal": 137,
+      "disconnected": 23,
+      "falseRoutes": 0,
+      "fieldsExact": 160,
+      "passableCells": 146934,
+      "cellErrors": 0,
+      "stalled": 0,
+      "sumExcess": 0,
+      "worstExcess": 0
+    },
+    "untrained": {
+      "maps": 160,
+      "reachable": 137,
+      "paths": 0,
+      "optimal": 0,
+      "disconnected": 23,
+      "falseRoutes": 0,
+      "fieldsExact": 0,
+      "passableCells": 146934,
+      "cellErrors": 133617,
+      "stalled": 160,
+      "sumExcess": 0,
+      "worstExcess": 0
+    },
+    "step30": {
+      "maps": 160,
+      "reachable": 137,
+      "paths": 137,
+      "optimal": 97,
+      "disconnected": 23,
+      "falseRoutes": 0,
+      "fieldsExact": 0,
+      "passableCells": 146934,
+      "cellErrors": 109938,
+      "stalled": 0,
+      "sumExcess": 202,
+      "worstExcess": 24
+    },
+    "step60": {
+      "maps": 160,
+      "reachable": 137,
+      "paths": 137,
+      "optimal": 136,
+      "disconnected": 23,
+      "falseRoutes": 0,
+      "fieldsExact": 14,
+      "passableCells": 146934,
+      "cellErrors": 22839,
+      "stalled": 0,
+      "sumExcess": 2,
+      "worstExcess": 2
+    },
+    "memoryOff": {
+      "maps": 160,
+      "reachable": 137,
+      "paths": 45,
+      "optimal": 34,
+      "disconnected": 23,
+      "falseRoutes": 0,
+      "fieldsExact": 0,
+      "passableCells": 146934,
+      "cellErrors": 106767,
+      "stalled": 160,
+      "sumExcess": 34,
+      "worstExcess": 14
+    },
+    "async72": {
+      "maps": 160,
+      "reachable": 137,
+      "paths": 137,
+      "optimal": 69,
+      "disconnected": 23,
+      "falseRoutes": 0,
+      "fieldsExact": 0,
+      "passableCells": 146934,
+      "cellErrors": 130756,
+      "stalled": 0,
+      "sumExcess": 264,
+      "worstExcess": 20
+    }
+  }
+}
